@@ -55,3 +55,8 @@ python sessions.py > sessions-sorted.json
 ```
 
 Requires Python 3.12 with the virtualenv activated (`source .venv/bin/activate`). The virtualenv is managed by `uv`.
+
+## Examples
+
+`example-my-schedule.md` — sample markdown schedule output from the app.
+`example-my-schedule.pdf` — the same schedule exported to PDF manually using the VS Code Markdown PDF extension.
