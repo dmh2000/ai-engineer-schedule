@@ -3,9 +3,10 @@
     "dates": "April 8-10, 2026",
     "location": "London, UK",
     "website": "https://ai.engineer/europe",
-    "totalSessions": 168,
+    "totalSessions": 188,
     "sessions": [
         {
+            "description": "Session title and abstract to be finalized by participating speaker",
             "day": "April 8",
             "time": "3:30-5:30pm",
             "room": "St. James",
@@ -15,6 +16,8 @@
             ]
         },
         {
+            "title": "Make your own event-sourced agent harness in 60 seconds",
+            "description": "What if your AI agent wasn't a black box, but a replayable, debuggable stream of events? \n\nWe built an Effect-based agent harness where everything (tool calls, LLM responses, retries, plugin loads) is an event. This isn't just architectural purity; it unlocks superpowers: • Multiple LLM requests per turn (parallel tool execution, prompt injection detection, chain-of-thought with verification) • Agent plugins loaded from across a network (hot-swap capabilities mid-conversation) • Full replay & time-travel debugging (reproduce that weird failure from production) • Event sourcing for agent state (perfect audit trails, undo/redo, branching conversations) The functional programming crowd figured out decades ago that side effects are where bugs hide. The AI agent ecosystem is learning this the hard way. I'll show you how Effect-TS's algebraic effects model maps perfectly onto agent orchestration-and demo a working harness that makes LangChain look like spaghetti. Expect code, live demos, and at least one controversial opinion about why most agent frameworks are overengineered RPC wrappers.",
             "day": "April 8",
             "time": "10:40am-12:00pm",
             "room": "Shelley",
@@ -35,7 +38,8 @@
             ]
         },
         {
-            "title": "Building with Claude Code, Cowork, and the API Platform",
+            "title": "How to Build Agents That Run for Hours (Without Losing the Plot)",
+            "description": "We'll cover: why self-evaluation is a trap and adversarial evaluator agents work better; why context compaction doesn't cure coherence drift but structured handoffs do; how to decompose work into testable sprint contracts; how to grade subjective output with rubrics an LLM can actually apply; and how to read traces as your primary debugging loop. Plus the question nobody asks: which parts of your harness should you delete when the next model drops?",
             "day": "April 8",
             "time": "9:00-10:20am",
             "room": "St. James",
@@ -46,6 +50,7 @@
             ]
         },
         {
+            "description": "Session title and abstract to be finalized by participating speaker",
             "day": "April 8",
             "time": "10:40am-12:00pm",
             "room": "St. James",
@@ -56,6 +61,7 @@
         },
         {
             "title": "Skill Issue: How We Used AI to Make Agents Actually Good at Supabase",
+            "description": "Writing Agent Skills is easy. Writing ones that actually improve agent performance is not.\n\nIn this hands-on workshop, you’ll build, test, and iterate on Agent Skills against real Supabase workflows using a prebuilt environment with MCP, CLI tooling, and an eval harness powered by Braintrust.\n\nYou’ll start by writing a simple Skill and observing how it changes agent behavior. Then we’ll push further: you’ll modify the Skill, introduce bad patterns, and see how performance shifts — sometimes improving, sometimes getting worse, and sometimes doing nothing at all. Along the way, we’ll surface common failure modes, like Skills that aren’t used, misleading instructions, or changes that look good but don’t hold up under evaluation.\n\nThe core loop of the workshop is simple: write a Skill, run evals, inspect results, and iterate. By the end, you’ll have a practical understanding of how to validate Skills, how to avoid common pitfalls, and how to design Skills that actually help agents perform better in real systems.\n\nIf you’re working with agents, this workshop will give you the tools to move beyond guesswork and start measuring what actually works.\n\nAnd if you want to see how these patterns hold up at scale, the follow-up talk on the 9th dives into our eval results and what actually moved the needle in production.",
             "day": "April 8",
             "time": "9:00-10:20am",
             "room": "Abbey",
@@ -65,12 +71,24 @@
             ]
         },
         {
+            "description": "Session title and abstract to be finalized by participating speaker",
             "day": "April 8",
             "time": "1:00-3:00pm",
             "room": "Shelley",
             "type": "workshop",
             "speakers": [
                 "Michael Arnaldi"
+            ]
+        },
+        {
+            "title": "Real Time Multimodal Agents with Gemini Live API + Q&A",
+            "day": "April 8",
+            "time": "9:00am-12:00pm",
+            "room": "Rutherford",
+            "type": "workshop",
+            "speakers": [
+                "Thor Schaeff",
+                "Patrick Löber"
             ]
         },
         {
@@ -95,7 +113,8 @@
             ]
         },
         {
-            "title": "Rebranding Retrieval: From RAG over Agentic Retrieval to Agent Memory",
+            "title": "Agentic Search for Context Engineering",
+            "description": "1. From RAG to Agentic Search How retrieval evolved from RAG to agentic RAG, and why agents building their own context changes everything.\n2. Choosing the Right Search Interface: Shell tools, dedicated database tools, file search. When each works, when each hits a ceiling, and how to combine them. \n3. Building Effective Database Retrieval Tools Many search tools are usually built-in. Database tools are powerful when customized. Practical guide on how to build effective database retrieval tools, including tool scoping, descriptions, output engineering, and error handling.\n4. Wrap-up + Q&A",
             "day": "April 8",
             "time": "9:00-10:20am",
             "room": "Wordsworth",
@@ -105,6 +124,17 @@
             ]
         },
         {
+            "title": "AI SDK v6",
+            "day": "April 8",
+            "time": "9:00-10:20am",
+            "room": "Shelley",
+            "type": "workshop",
+            "speakers": [
+                "Nico Albanese"
+            ]
+        },
+        {
+            "description": "Session title and abstract to be finalized by participating speaker",
             "day": "April 8",
             "time": "1:00-3:00pm",
             "room": "Moore",
@@ -124,6 +154,19 @@
             ]
         },
         {
+            "title": "Building Live Agents",
+            "day": "April 8",
+            "time": "1:00-3:00pm",
+            "room": "Rutherford",
+            "type": "workshop",
+            "speakers": [
+                "Thor Schaeff",
+                "Philipp Schmid"
+            ]
+        },
+        {
+            "title": "Skills at Scale",
+            "description": "Write once, run in Claude, Codex, Cursor, and your own agents\n\nEvery developer using AI tools has the same problem: they prompt the same way, for the same tasks, over and over. Skills fix this. A skill is a portable unit of agent behavior that teaches any AI tool how to do a specific job. Write one, drop it into your editor, and it just works. Across tools. Across teams.\n\nMost people don't know this primitive exists. In this hands-on workshop, you'll write real skills, test them live, and see how one file can power Claude.ai, Claude Code, Cursor, and Codex without changing a line.\n\nThen we'll go deeper. You'll see how the WorkOS CLI uses this same pattern to power 15 framework\nintegrations — each one a skill composed with others, wired into an agent that installs and configures\nAuthKit in under 60 seconds. That's not a demo. That's production code, shipping today.\n\nWhat you'll do:\nWrite 2+ skills for tasks you actually do at workInstall and test them across AI tools in real timeLearn the craft of good skill writing — specificity, constraints, composabilitySee how skills compose and scale inside a real CLI powered by the Claude Agent SDKWhat you'll leave with:\nWorking skills installed in your AI tools, ready to use Monday morningA repeatable pattern for turning any recurring task into a portable skillThe mental model for when a skill is enough and when you need a full agentNo repos to clone. No dependencies to install. Bring a laptop with Claude Code or Claude.ai and something you're tired of doing manually.",
             "day": "April 8",
             "time": "10:40am-12:00pm",
             "room": "Abbey",
@@ -134,6 +177,8 @@
             ]
         },
         {
+            "title": "Mergeable by default: Building the context engine to save time and tokens",
+            "description": "Agents can generate code. The hard part is generating code that's right for your system, team conventions, and past decisions. That's a context problem that naive RAG, MCP servers, and bigger context windows don't solve. Without the right context, that code costs you twice: once in tokens, again in long review cycles.\n\nThis talk is a practitioner's guide to building a context engine: the reasoning layer that brings together your organizational context and delivers only what the agent needs for the task at hand. I'll walk through the challenges that matter: reasoning across conflicting sources, maintaining permissions, and personalizing results based on who's asking and what they're working on. Along the way, we'll go deep on specific components with live demos and technical breakdowns.\n\nDrawn from real lessons building this in production, including what we got wrong.",
             "day": "April 8",
             "time": "1:00-3:00pm",
             "room": "Wordsworth",
@@ -177,6 +222,7 @@
         },
         {
             "title": "Building Your Own Secure AI Workflows: Human-in-the-Loop Automation with n8n",
+            "description": "Session title and abstract to be finalized by participating speaker",
             "day": "April 8",
             "time": "10:40am-12:00pm",
             "room": "Wordsworth",
@@ -196,7 +242,7 @@
         },
         {
             "title": "Build Your First Demand-Driven Context Base: Let AI Agents Tell You What They Need",
-            "description": "London's black cab drivers don't learn \"The Knowledge\" by reading a map. An examiner gives them a destination, they get lost, they discover which streets they didn't know, they go learn those streets. Each run fills gaps the previous one revealed — until they know the city. Nobody told them what to learn. The journeys told them.\n\nThat's the opposite of what every enterprise team is doing with AI agents right now. We curate tribal knowledge into skills.md files and structured knowledge bases, through weeks of documentation sprints and interviews with senior engineers, hoping we captured the right context. It's the map approach. It doesn't scale and it ages badly.",
+            "description": "London's black cab drivers don't learn \"The Knowledge\" by reading a map. An examiner gives them a destination, they get lost, they discover which streets they didn't know, they go learn those streets. Each run fills gaps the previous one revealed — until they know the city. Nobody told them what to learn. The journeys told them.\n\nThat's the opposite of what every enterprise team is doing with AI agents right now. We curate tribal knowledge into skills.md files and structured knowledge bases, three people argue over a Miro board about what the agent needs to know, someone screenshots it into Confluence, and we wonder why the agent still can't reason about anything domain-specific. The industry has great tools for context management — RAG, vector databases, prompt engineering. But the harder unsolved problem is context discovery: how do you even know what to curate? Without solving it, your enterprise agent is just an expensive autocomplete.\n\nIn this hands-on workshop, you'll do what the cab drivers do — and what we do at IKEA Digital — give your agent destinations instead of maps. You'll build a Demand-Driven Context (DDC) base from scratch, where real problems drive what gets curated, not top-down guessing.\n\nThe exercise is simple but the insight is profound:\n\nYou'll get a realistic enterprise problem (we provide problem cards)\nYou'll give it to an AI agent with zero domain context\nThe agent will fail — and generate an information checklist of exactly what's missing\nYou'll fill the gaps using reference material we provide\nThe agent will try again — and succeed\nThat moment — when the agent goes from confidently wrong to correctly reasoned — is when DDC clicks. You didn't document everything. You documented exactly what one problem demanded. Now multiply that by 30 problems and you have a better knowledge base than months of top-down curation.\n\nWhat you'll build:\n\nA working knowledge base repo with structured domain entities, a sandbox for problem exploration, and a repeatable process for growing the knowledge base problem-by-problem. Everything in Markdown — human-readable, machine-parseable, Git-friendly. You'll also see how to use Claude Code sub-agents to separate concerns — a curator agent that identifies what context is missing, a solver agent that uses the curated context to reason, and role-specific agents (architect, engineer, product owner) that share the same knowledge base but operate with different reasoning boundaries. No custom tooling required — just CLAUDE.md files, sub-agent task delegation, and the knowledge repo structure doing the heavy lifting.\n\nWhat you'll experience:\n\nThe \"flip\" moment — agents telling you what they need instead of you guessing what to give them\nHow learning paths emerge from problems rather than being designed upfront\nHow different problems reveal overlapping context needs — showing you where to invest curation effort\nThe TDD parallel — DDC is to knowledge bases what TDD is to code\nWhat you'll see from real production use:\n\nWe've been running DDC at IKEA Digital against real vendor integration problems, architecture decisions, and system design tasks. The workshop includes a live walkthrough of actual DDC sessions — real enterprise problems, the information checklists agents generated, how context was curated, and the before/after of agent output quality. You'll see real numbers: knowledge base growth curves, context reuse across problems, and how agent accuracy improves from problem 1 to problem N.\n\nWhat you'll leave with:\n\nA working DDC knowledge base you can extend with your own domain\nA repeatable process for demand-driven curation\nA template repo with structure, formats, and agent guidance\nEvidence from real production use that demand-driven curation produces less volume but more signal than top-down documentation\nThe conviction that 30 real problems beat 6 months of documentation\nNo specific programming language required. Bring a laptop with Claude Code, Cursor, or any LLM-powered coding tool. All content is in Markdown — this is about knowledge, not code.\n\nWhether you're an engineer building enterprise agents, an architect designing knowledge systems, or a team lead who's tried and failed to curate domain knowledge for LLMs — this workshop gives you a framework you can apply the week you get home from London.",
             "day": "April 8",
             "time": "3:30-5:30pm",
             "room": "Shelley",
@@ -206,7 +252,19 @@
             ]
         },
         {
+            "title": "From Google AI Studio to Antigravity",
+            "day": "April 8",
+            "time": "3:30-5:30pm",
+            "room": "Rutherford",
+            "type": "workshop",
+            "speakers": [
+                "Paige Bailey",
+                "Guillaume Vernade"
+            ]
+        },
+        {
             "title": "Ship Real Agents: Hands-On Evals for Agentic Applications",
+            "description": "You shipped an AI agent. It works great on your test queries. But how do you know it works on your users' queries? How do you know a prompt change that fixes one thing didn't break three others? And when a new model drops next quarter, how do you know whether to upgrade? If your answer to any of these is \"I run it a few times and check,\" this workshop is for you.\n\nIn this hands-on session, you'll build a complete evaluation pipeline for an AI agent from scratch. Starting with a financial analysis chatbot built on the Claude Agent SDK, you'll instrument it with tracing, run it against diverse test cases, and then do the thing most tutorials skip: actually read your data. You'll categorize failures by root cause, define success criteria, and use that analysis to decide what to measure before writing a single eval. Then you'll build three types of evaluators: fast deterministic code checks, built-in LLM-as-a-judge evals like faithfulness, and a custom rubric you design yourself. You'll validate your judges against your own human labels, because an eval you haven't tested is just a fancy way of being wrong at scale.\n\nThe workshop doesn't stop at scoring. You'll save failure cases as reusable datasets, improve your agent's prompts based on what the evals told you, and run controlled experiments to prove the improvement with numbers instead of gut feel. Along the way, you'll learn practical frameworks: the impact hierarchy for prioritizing fixes, the Swiss Cheese model for layering defenses, and the eval-iterate cycle that turns a prototype into a production system. You'll leave with a working notebook, a free Phoenix Cloud account with your traces and eval results, and a repeatable process you can apply to any AI application the day you get home.",
             "day": "April 8",
             "time": "3:30-5:30pm",
             "room": "Westminster",
@@ -241,7 +299,7 @@
         },
         {
             "title": "Ralph Loops: Build Dumb AI Loops That Ship",
-            "description": "Dumb loops beat clever workflows. In this hands-on workshop, you'll build Ralph Loops — dead-simple AI loops over real tickets — and set up synthetic feedback loops so you can test locally and iterate even faster. We'll cover: (1) Setting up your first Ralph Loop to process tickets end-to-end, (2) Building synthetic feedback loops for rapid local testing without waiting on production data, (3) How simple loops outperform elaborate multi-agent orchestration in practice, and (4) The team and leadership implications — how this changes how teams should be organised, how much work you can get done, and how to manage the real risk of burnout. Bring your laptop: you'll leave with working loops you can take back to your team.",
+            "description": "Dumb loops beat clever workflows. Most teams building with AI agents reach for multi-agent orchestration, planning graphs, and elaborate tool chains. Then they spend months debugging\n  them. A single loop that processes one ticket at a time, evaluates its own output, and improves on the next run will outperform all of it.\n\nIn this hands-on workshop you will build three things. First, a working Ralph Loop that processes real tickets end-to-end. Second, a synthetic feedback loop so you can test and iterate locally without waiting on production data. Third, a self-improving cycle where the loop's output quality gets better with every run without you touching the prompt.\n\nWe will also dig into what this means for teams: when one loop can clear a backlog that used to need five people, the interesting questions stop being technical.\n\nBring your laptop. You will leave with working loops you can take back to your team.",
             "day": "April 8",
             "time": "1:00-3:00pm",
             "room": "Abbey",
@@ -287,8 +345,18 @@
             "speakers": []
         },
         {
+            "title": "Opening Address",
             "day": "April 9",
             "time": "9:00-9:10am",
+            "room": "Keynote",
+            "type": "keynote",
+            "speakers": [
+                "AIE Welcome"
+            ]
+        },
+        {
+            "day": "April 9",
+            "time": "9:10-9:30am",
             "room": "Keynote",
             "type": "keynote",
             "speakers": [
@@ -297,7 +365,7 @@
         },
         {
             "day": "April 9",
-            "time": "9:10-9:30am",
+            "time": "9:30-9:50am",
             "room": "Keynote",
             "type": "keynote",
             "speakers": [
@@ -316,7 +384,7 @@
         {
             "title": "Harness Engineering: How to Build Software When Humans Steer and Agents Execute",
             "day": "April 9",
-            "time": "9:30-9:50am",
+            "time": "9:50-10:10am",
             "room": "Keynote",
             "type": "keynote",
             "speakers": [
@@ -326,7 +394,7 @@
         {
             "title": "OpenClaw update",
             "day": "April 9",
-            "time": "9:50-10:10am",
+            "time": "10:10-10:30am",
             "room": "Keynote",
             "type": "keynote",
             "speakers": [
@@ -391,6 +459,7 @@
             ]
         },
         {
+            "description": "Session title and abstract to be finalized by participating speaker",
             "day": "April 9",
             "time": "11:40am-12:00pm",
             "room": "St. James",
@@ -401,6 +470,7 @@
             ]
         },
         {
+            "description": "Session title and abstract to be finalized by participating speaker",
             "day": "April 9",
             "time": "11:40am-12:00pm",
             "room": "Abbey",
@@ -467,6 +537,8 @@
             ]
         },
         {
+            "title": "I Gave an AI Agent the Keys to My Life (Here's What Happened)",
+            "description": "My AI agent reads my email, backs up its own memory and configuration at 2am, monitors its own health, and drafts replies to business proposals. I didn't plan any of this. It happened one permission at a time.\n\nThis talk is an honest walkthrough of what it actually looks like to live with a personal AI agent running around the clock. Not a demo of what's possible but a story of what happened.\n\nI'll cover:\n\n- The permission creep timeline: from \"read my files\" to \"handle my communications\" over several months\n- What the agent does at 3am: the real cron ecosystem, what I wake up to, what it produces overnight\n- How it monitors itself, recovers from failures, updates itselft\n- The trust that emerged: what it can do without asking, what requires permission, how that boundary gets enforced\n- Why I gave my agent a personality file that tells it to disagree with me (this helps a lot!)\n\nThis talk is for anyone building or thinking about building personal AI agents. No theory, no frameworks. Just real lessons from months of running one in production against my actual life. It's still (and always) a work in progress.",
             "day": "April 9",
             "time": "12:00-12:20pm",
             "room": "Fleming",
@@ -477,7 +549,8 @@
             ]
         },
         {
-            "title": "AI Benchmarks for Vertical Industries",
+            "title": "The Domain-Native AI Organization: How to leverage domain expertise to win in vertical AI",
+            "description": "Session title and abstract to be finalized by participating speaker",
             "day": "April 9",
             "time": "12:00-12:20pm",
             "room": "Moore",
@@ -508,6 +581,18 @@
             "track": "Harness Engineering",
             "speakers": [
                 "Philipp Schmid"
+            ]
+        },
+        {
+            "title": "What's new in AI Audio?",
+            "description": "A look at the latest updates on AI Audio from the Google DeepMind team. We'll be looking at the latest capabilities in audio understanding, speech generation, real-time multimodal agents, and music generation.",
+            "day": "April 9",
+            "time": "2:50-3:10pm",
+            "room": "Fleming",
+            "type": "talk",
+            "track": "Claws & Personal Agents",
+            "speakers": [
+                "Thor Schaeff"
             ]
         },
         {
@@ -548,6 +633,18 @@
             ]
         },
         {
+            "title": "Proving Agents Correct: Memory Architecture and Formal Verification for Clawdbot",
+            "description": "As AI agents like Clawdbot take on more autonomous actions — managing messages, executing commands, and maintaining persistent memory — how do we know they're behaving correctly? In this talk, we explore two critical dimensions of agent reliability: memory architecture and formal verification.\n\nFirst, we'll dive into how Clawdbot's memory system works — from workspace-scoped Markdown files to append-only daily logs — and the design decisions that make agent memory durable, auditable, and safe. Then, we'll look at how TLA+ formal models can serve as a machine-checkable security regression suite, catching invariant violations before they ship.\n\nYou'll leave with practical techniques for applying formal verification to your own agent systems.",
+            "day": "April 9",
+            "time": "12:20-12:40pm",
+            "room": "Fleming",
+            "type": "talk",
+            "track": "Claws & Personal Agents",
+            "speakers": [
+                "Sally OMalley"
+            ]
+        },
+        {
             "title": "Viktor — AI Coworker That Lives in Slack",
             "day": "April 9",
             "time": "3:10-3:30pm",
@@ -571,8 +668,8 @@
             ]
         },
         {
-            "title": "What Does Multi-Modal and Coding Have to Do with Legal?",
-            "description": "Legal industry is all about text. For a long time, we’ve been relying on technologies such as OCR, lossy conversions to markdown, text embedding based RAG, and text based citations to transform legal data into LLM facing data . \nBut what if Legal isn’t just text not anymore? What if we could side-step the ”traditional” thinking of LLMs and agents operating on text in legal and let the agents just *see* the context it’s operating in, just like a human would see the document we’re reading and the web/mobile application interface we’re using? What if we also equip legal with coding capabilities to solve traditional legal problems with a software engineers toolset?\n\nThis lightening talk is about how we challenge our foundation and bring cutting edge model innovations to the legal industry.",
+            "title": "Rethinking Document Reading for Legal AI: From OCR Pipelines to Multimodal Agents",
+            "description": "Every production legal AI system runs some version of the same pipeline: ingest, OCR, store, read. It works - until you realize it silently destroys information lawyers depend on. In legal, where a missed redline can change a clause's meaning, \"mostly works\" isn't good enough.\nAt Legora, we process millions of legal documents and have been testing what happens when you stop treating every document the same at ingest time. Instead, we let multimodal agents decide at query time how each document should be parsed and read. This talk covers what we gained, where agentic multimodal parsing breaks down, and the hard problems at the center of it: How do you cite a document the model parsed on the fly?",
             "day": "April 9",
             "time": "12:40-1:00pm",
             "room": "Abbey",
@@ -668,18 +765,6 @@
             ]
         },
         {
-            "title": "Proving Agents Correct: Memory Architecture and Formal Verification for Clawdbot",
-            "description": "As AI agents like Clawdbot take on more autonomous actions — managing messages, executing commands, and maintaining persistent memory — how do we know they're behaving correctly? In this talk, Vignesh Natarajan, OpenClaw maintainer and creator of the clawdbot-formal-models project, explores two critical dimensions of agent reliability: memory architecture and formal verification.\n\nFirst, we'll dive into how Clawdbot's memory system works — from workspace-scoped Markdown files to append-only daily logs — and the design decisions that make agent memory durable, auditable, and safe. Then, we'll look at how TLA+ formal models can serve as a machine-checkable security regression suite, catching invariant violations before they ship.\n\nVignesh will share lessons from building Bottle Royale (bottleroyale.ai), where AI models battle in board games, and how formal methods helped ensure fair play and correctness in adversarial multi-agent scenarios. You'll leave with practical techniques for applying formal verification to your own agent systems.",
-            "day": "April 9",
-            "time": "12:20-12:40pm",
-            "room": "Fleming",
-            "type": "talk",
-            "track": "Claws & Personal Agents",
-            "speakers": [
-                "Vignesh Natarajan"
-            ]
-        },
-        {
             "title": "Your Product Is the Backlog: Engineering the Pipeline from Product Signals to Pull Requests",
             "description": "Every product generates a firehose of signals; users rage-clicking through broken flows, error spikes at 2am, experiments that quietly tank a metric, a customer complaining in Slack. Today, a human has to notice, triage and eventually write the fix. We're building a system at PostHog that automatically collapses that entire chain.\n\nI'll cover how we ingest and normalize signals across very different sources; session replays, error tracking, analytics, logs, experiments, and third-party tools like Slack. How we convert noisy, unstructured signals into well-scoped coding tasks with enough context for an agent to act on. How we orchestrate agents against real codebases, run them in secure sandboxed environments, and decide what's worth shipping.",
             "day": "April 9",
@@ -705,6 +790,7 @@
             ]
         },
         {
+            "title": "You can't just one shot it",
             "day": "April 9",
             "time": "2:50-3:10pm",
             "room": "Abbey",
@@ -725,6 +811,7 @@
             ]
         },
         {
+            "description": "As natural language becomes our primary interface with machines, voice is having a moment, from customer support to NPCs to “voicecoding.” Yet it’s still far from truly human. We’ll look back at how voice AI has evolved, the technical hurdles ahead, and where we’re taking the field to.",
             "day": "April 9",
             "time": "2:30-2:50pm",
             "room": "Abbey",
@@ -785,15 +872,18 @@
         {
             "title": "Think You Can Build a Game with AI? Think Again! The New Games Are Just Being Invented!",
             "description": "With the recent development of AI, either you or your friend probably vibe coded a game using Gemini, on Three.js. But that is old news now. If everyone can do that, what is next? The next massive hit, the one that millions of people across the world will play, is just about to be born. Wanna know more? Come see this talk!",
-            "day": "April 9",
-            "time": "5:00-5:20pm",
-            "room": "Keynote",
-            "type": "keynote",
+            "day": "April 10",
+            "time": "12:40-1:00pm",
+            "room": "Moore",
+            "type": "talk",
+            "track": "Generative Media",
             "speakers": [
                 "Danielle An"
             ]
         },
         {
+            "title": "It Ain't Broke: Why Software Fundamentals Matter More Than Ever",
+            "description": "div]:bg-bg-000/50 [&_pre>div]:border-0.5 [&_pre>div]:border-border-400 [&_.ignore-pre-bg>div]:bg-transparent [&_.standard-markdown_:is(p,blockquote,h1,h2,h3,h4,h5,h6)]:pl-2 [&_.standard-markdown_:is(p,blockquote,ul,ol,h1,h2,h3,h4,h5,h6)]:pr-8 [&_.progressive-markdown_:is(p,blockquote,h1,h2,h3,h4,h5,h6)]:pl-2 [&_.progressive-markdown_:is(p,blockquote,ul,ol,h1,h2,h3,h4,h5,h6)]:pr-8\">_*]:min-w-0 gap-3 standard-markdown\">AI coding tools are overhyped and powerful at the same time. Used well, they're extraordinary. Used badly, they'll bury you in spaghetti code faster than any human team could. The difference isn't the tool. It's the process. After 18 months of teaching developers to build with AI agents, Matt Pocock has watched the same patterns emerge: the devs who succeed aren't the ones who delegate everything or nothing. They're the ones who fall back on engineering fundamentals. In this talk, he shares the iterative process his students use to ship high-quality applications with AI agent swarms, and why the principles that make it work (ubiquitous language, vertical slices, TDD, deep modules) are decades-old ideas that didn't break. They got more important.",
             "day": "April 9",
             "time": "5:20-5:40pm",
             "room": "Keynote",
@@ -814,7 +904,101 @@
             ]
         },
         {
-            "title": "Agentcraft 2",
+            "title": "The agent-ready web: Simplify user actions with WebMCP",
+            "day": "April 9",
+            "time": "11:15-11:40am",
+            "room": "Rutherford",
+            "type": "talk",
+            "track": "Google DeepMind/Gemini",
+            "speakers": [
+                "Tara Agyemang"
+            ]
+        },
+        {
+            "title": "AI on Android: Ask me Anything",
+            "day": "April 9",
+            "time": "11:40am-12:00pm",
+            "room": "Rutherford",
+            "type": "talk",
+            "track": "Google DeepMind/Gemini",
+            "speakers": [
+                "Florina Muntenescu",
+                "Oli Gaymond"
+            ]
+        },
+        {
+            "title": "Agentic Evaluations at Scale — For Everybody",
+            "day": "April 9",
+            "time": "12:00-12:20pm",
+            "room": "Rutherford",
+            "type": "talk",
+            "track": "Google DeepMind/Gemini",
+            "speakers": [
+                "Nicholas Kang",
+                "Michael Aaron"
+            ]
+        },
+        {
+            "title": "Build & deploy AI-powered apps",
+            "day": "April 9",
+            "time": "12:20-12:40pm",
+            "room": "Rutherford",
+            "type": "talk",
+            "track": "Google DeepMind/Gemini",
+            "speakers": [
+                "Paige Bailey"
+            ]
+        },
+        {
+            "title": "Scaling Agents on Kubernetes with acpx and ACP",
+            "description": "What happens when you stop using one coding agent at a time and start running dozens in parallel on Kubernetes? Onur Solmaz, maintainer of OpenClaw and creator of acpx, walks through the architecture behind massively parallel PR triage and bug fixing using disposable agent pods. He introduces acpx — a headless CLI client for the Agent Client Protocol (ACP) — and shows how it replaces brittle PTY scraping with structured, protocol-driven communication between agents. The talk covers how ACP enables harness interoperability in OpenClaw, letting users drive Claude Code, Codex, and other coding agents through a single unified interface — whether from a terminal, Telegram, or Discord. Expect a live demo of agentic workflows orchestrated through acpx v0.4's node-based graph system, where deterministic steps drive multiple coding agents through routine engineering tasks at scale.",
+            "day": "April 9",
+            "time": "2:30-2:50pm",
+            "room": "Fleming",
+            "type": "talk",
+            "track": "Claws & Personal Agents",
+            "speakers": [
+                "Onur Solmaz"
+            ]
+        },
+        {
+            "title": "Accelerating Gemma on Device with LiteRT",
+            "day": "April 9",
+            "time": "12:40-1:00pm",
+            "room": "Rutherford",
+            "type": "talk",
+            "track": "Google DeepMind/Gemini",
+            "speakers": [
+                "Chintan Parikh",
+                "Weiyi Wang"
+            ]
+        },
+        {
+            "title": "Sovereign Escape Velocity: AI Ownership with Open Models",
+            "day": "April 9",
+            "time": "2:30-2:50pm",
+            "room": "Rutherford",
+            "type": "talk",
+            "track": "Google DeepMind/Gemini",
+            "speakers": [
+                "Ian Ballantyne",
+                "Gus Martins"
+            ]
+        },
+        {
+            "title": "Research Scientist at Google DeepMind",
+            "day": "April 9",
+            "time": "3:10-3:30pm",
+            "room": "Rutherford",
+            "type": "talk",
+            "track": "Google DeepMind/Gemini",
+            "speakers": [
+                "Brendon Dillon"
+            ]
+        },
+        {
+            "title": "AgentCraft: Putting the Orc in Agent Orchestration",
+            "description": "Session title and abstract to be finalized by participating speaker",
             "day": "April 10",
             "time": "10:00-10:10am",
             "room": "Keynote",
@@ -824,7 +1008,8 @@
             ]
         },
         {
-            "title": "Pi - the Coding Agent behind OpenClaw",
+            "title": "Building pi in a World of Slop",
+            "description": "All I wanted was a shitty coding agent that is truly mine. And I’d have loved to just tell you why and how I built pi. But then Peter decided to make it the agentic core of OpenClaw. And now pi is collateral. So yes, this is a talk about pi. But it is also a talk about how agents are destroying OSS, how I deal with that, and a plea to slow the fuck down.",
             "day": "April 10",
             "time": "10:10-10:30am",
             "room": "Keynote",
@@ -835,7 +1020,7 @@
         },
         {
             "day": "April 9",
-            "time": "10:10-10:30am",
+            "time": "5:00-5:20pm",
             "room": "Keynote",
             "type": "keynote",
             "speakers": [
@@ -843,6 +1028,7 @@
             ]
         },
         {
+            "description": "Session title and abstract to be finalized by participating speaker",
             "day": "April 10",
             "time": "9:20-9:40am",
             "room": "Keynote",
@@ -852,8 +1038,9 @@
             ]
         },
         {
+            "title": "Agents need more than a chat",
             "day": "April 10",
-            "time": "9:40-10:00am",
+            "time": "5:00-5:20pm",
             "room": "Keynote",
             "type": "keynote",
             "speakers": [
@@ -864,15 +1051,17 @@
             "title": "Scaling Reinforcement Learning: Lessons from Trillion-Token Deployments at Fortune 500s",
             "description": "Building production-ready agents with Reinforcement Learning (RL) requires significantly more than a standard RFT (Rejection Fine-Tuning) API. To move beyond the \"Assistant\" hype and unlock true agentic impact, enterprises must adopt a holistic RLOps approach.\nIn this session, Julien Launay (CEO, Adaptive ML) explains what is needed to deploy Enterprise AI at scale. \n* Synthetic Data Generation Strategies: How to bootstrap specialized models using your own proprietary datasets to create high-fidelity training signals.\n* Self-Play & Mock Environments: Building the \"digital playgrounds\" where agents can fail safely and learn exponentially.\n* Aligned AI Judges: Moving past the \"human-in-the-loop\" bottleneck by deploying specialized models to maintain quality and alignment at scale.\nAttendees will learn how a unified RLOps pipeline bridges the gap towards business value, turning generalist models into specialized, high-performance assets for complex organizations.",
             "day": "April 10",
-            "time": "11:15-11:40am",
+            "time": "11:40am-12:00pm",
             "room": "Abbey",
-            "type": "track_keynote",
+            "type": "talk",
             "track": "GPUs & LLM Infrastructure",
             "speakers": [
                 "Jullien Launay"
             ]
         },
         {
+            "title": "Replacing 12K LoC with a 200 LoC Skill",
+            "description": "TODO",
             "day": "April 10",
             "time": "11:15-11:40am",
             "room": "Fleming",
@@ -907,6 +1096,8 @@
             ]
         },
         {
+            "title": "Context Is the New Code",
+            "description": "We version control code, review it, test it, and observe it in production. We spent two decades building rigorous lifecycles around it.\n\nNow look at how we treat the context that drives AI coding agents: rules files copy-pasted from blog posts, prompts edited by hand, memory nobody audits. We’re in the cowboy coding era of context.\n\nIf context is the primary lever determining what agents produce, it deserves the same engineering rigor we give code. The Context Development Lifecycle (Generate, Evaluate, Distribute, Observe) gives us the stages. The process practices wrap around it: version control, peer review, CI/CD pipelines, and the team workflows to make context a shared engineering responsibility.\n\nThen there’s the bigger picture: the context flywheel. As agents consume context and produce results, every observation feeds back into better context, which produces better results. The teams that get this loop spinning build a compounding advantage that becomes their moat.\n\nThis is not a solved problem. It’s a journey we’ve already started, and if the DevOps transition taught us anything, the teams that figure out the lifecycle first will pull ahead fast.",
             "day": "April 10",
             "time": "11:15-11:40am",
             "room": "Westminster",
@@ -919,9 +1110,9 @@
         {
             "title": "Single Sign-On for MCPs",
             "day": "April 10",
-            "time": "11:40am-12:00pm",
+            "time": "11:15-11:40am",
             "room": "Abbey",
-            "type": "talk",
+            "type": "track_keynote",
             "track": "GPUs & LLM Infra",
             "speakers": [
                 "Garrett Galow"
@@ -977,6 +1168,7 @@
         },
         {
             "title": "MCP UI",
+            "description": "Session title and abstract to be finalized by participating speaker",
             "day": "April 10",
             "time": "12:00-12:20pm",
             "room": "St. James",
@@ -1025,6 +1217,8 @@
             ]
         },
         {
+            "title": "Lawrence Jones - Fighting AI with AI",
+            "description": "At incident.io we're building AI SRE: a system that investigates production incidents autonomously, digging through logs, metrics, traces and code changes to tell you what's gone wrong and how to fix it. It's one of the most complex AI products out there: a deeply nested tree of agents, extremely ambiguous problems, integrating with nondeterministic telemetry systems. When something breaks, you can't just look at a prompt and its output — you need to trace through the entire chain to find where reasoning went sideways.\n\nOur answer to this complexity has been to fight AI with AI — building internal tools where AI agents help us understand, debug, and improve our own AI systems. This talk walks through the specific tools and workflows we've built:\n\nEvals that actually work: a CLI and red-green runbook that turns \"this interaction went wrong\" into a proven fix, structured so AI agents can follow the process end-to-endFilesystem downloads: serialising complex agent traces as markdown that AI agents can read and reason about, turning hour-long debugging sessions into 5-minute conversationsAnalysis at scale: a pipeline where 25 parallel AI agents each analyse an investigation, then cluster results to surface systemic patterns across a customer's incidentsAI-powered feedback loops: using AI agents to dogfood our own tools, submitting structured feedback that feeds directly into what we build next\n\nNone of this requires exotic infrastructure. The patterns are straightforward: give AI agents access to the same debugging information your engineers use, but in a format they can read. Write runbooks they can follow. Build pipelines where AI does the repetitive analysis and surfaces the patterns for humans to act on.\n                                          \nIf you're building AI products and finding the complexity is outpacing your ability to debug and improve them, this talk will give you concrete strategies to close that gap.",
             "day": "April 10",
             "time": "12:20-12:40pm",
             "room": "Fleming",
@@ -1071,7 +1265,7 @@
         {
             "title": "MLX Genmedia",
             "day": "April 10",
-            "time": "12:40-1:00pm",
+            "time": "11:40am-12:00pm",
             "room": "Moore",
             "type": "talk",
             "track": "Generative Media",
@@ -1259,7 +1453,7 @@
             ]
         },
         {
-            "title": "Fireside Chat with swyx and Tuomas Artman",
+            "title": "Fireside Chat with swyx and Linear's Tuomas Artman",
             "day": "April 10",
             "time": "4:30-4:50pm",
             "room": "Keynote",
@@ -1270,8 +1464,9 @@
             ]
         },
         {
+            "title": "The Friction Is Your Judgment",
             "day": "April 10",
-            "time": "4:50-5:10pm",
+            "time": "5:20-5:40pm",
             "room": "Keynote",
             "type": "keynote",
             "speakers": [
@@ -1292,7 +1487,7 @@
             "title": "What Do Models Still Suck At?",
             "description": "What type of real world model responses do users still hate? We get to see millions of user's prompts - and we let users 'dislike both' on the Arena. We'll show you trends and examples of the tasks that LLMs still suck at despite the relentless hillclimbing.",
             "day": "April 10",
-            "time": "5:10-5:30pm",
+            "time": "9:40-10:00am",
             "room": "Keynote",
             "type": "keynote",
             "speakers": [
@@ -1300,7 +1495,7 @@
             ]
         },
         {
-            "title": "How to build a personal computer use agent and where the limits are",
+            "title": "Harnesses in AI: A Deep Dive",
             "day": "April 9",
             "time": "2:30-2:50pm",
             "room": "Westminster",
@@ -1322,6 +1517,74 @@
             ]
         },
         {
+            "title": "New Frontiers in GenMedia",
+            "day": "April 10",
+            "time": "11:15-11:40am",
+            "room": "Rutherford",
+            "type": "talk",
+            "track": "Google DeepMind/Gemini",
+            "speakers": [
+                "Guillaume Vernade"
+            ]
+        },
+        {
+            "title": "Accelerating Gemma on Device with LiteRT",
+            "day": "April 10",
+            "time": "11:40am-12:00pm",
+            "room": "Rutherford",
+            "type": "talk",
+            "track": "Google DeepMind/Gemini",
+            "speakers": [
+                "Chintan Parikh",
+                "Weiyi Wang"
+            ]
+        },
+        {
+            "title": "Researcher / Applied AI talk",
+            "day": "April 10",
+            "time": "12:00-12:38pm",
+            "room": "Rutherford",
+            "type": "talk",
+            "track": "Google DeepMind/Gemini",
+            "speakers": [
+                "Sander Dieleman"
+            ]
+        },
+        {
+            "title": "Agentic Panel with KP Sawhney",
+            "day": "April 10",
+            "time": "12:40-1:00pm",
+            "room": "Rutherford",
+            "type": "talk",
+            "track": "Google DeepMind/Gemini",
+            "speakers": [
+                "KP Sawhney",
+                "Ian Ballantyne"
+            ]
+        },
+        {
+            "title": "Office Hours",
+            "day": "April 10",
+            "time": "2:50-3:10pm",
+            "room": "Rutherford",
+            "type": "talk",
+            "track": "Google DeepMind/Gemini",
+            "speakers": [
+                "Google DeepMind team"
+            ]
+        },
+        {
+            "title": "Office Hours",
+            "day": "April 10",
+            "time": "3:10-3:30pm",
+            "room": "Rutherford",
+            "type": "talk",
+            "track": "Google DeepMind/Gemini",
+            "speakers": [
+                "Google DeepMind team"
+            ]
+        },
+        {
             "title": "Expo Session – Encord #1",
             "day": "April 9",
             "time": "10:30-10:48am",
@@ -1340,7 +1603,7 @@
             "speakers": []
         },
         {
-            "title": "Expo Session – Unblocked #1",
+            "title": "Stop babysitting your agents: building a context engine for mergeable code",
             "day": "April 9",
             "time": "10:30-10:48am",
             "room": "Wordsworth",
@@ -1360,8 +1623,8 @@
             "speakers": []
         },
         {
-            "title": "Snapshot the Machine, Not the State: Firecracker MicroVMs for Durable AI Agents",
-            "description": "The standard way to make AI agents reliable is to decompose your logic into deterministic workflows, annotate step boundaries, and reason about replay semantics. That works fine for a lot of things. But it gets painful when your agent needs to install system packages, write temp files, stream tokens to a UI, and then wait three days for a human to click approve. At Trigger.dev, after two years of building open-source agent infrastructure, we took a different approach: just snapshot the whole machine. We run agents inside Firecracker microVMs. When an agent hits a wait, we snapshot the entire VM (process, memory, filesystem, installed packages) and release all compute. When the wait resolves, the VM restores in milliseconds. No replay, no rehydration, no step boundaries. Your code doesn't know it was ever suspended.\nThis talk is a technical walkthrough of how VM-level checkpointing works for AI agents. I'll cover the architecture, share real production numbers on snapshot sizes, restore latency, and cost, and talk honestly about the hard parts: network socket state, clock skew, and snapshot growth. I'll also demo it live. An interactive agent that streams output, accepts human input mid-execution, suspends via VM snapshot with compute dropping to zero, and resumes exactly where it left off. Everything is open-source and self-hostable.\nYou'll leave knowing when application-level checkpointing is the right call versus VM-level snapshots, and with enough detail to evaluate the approach for your own workloads.",
+            "title": "Two Roads to Durable Agents: Replay vs. Snapshot",
+            "description": "AI agents that run for hours, wait on humans, and call dozens of tools need durability. Today the default answer is application-level replay: record every step, replay the log on recovery, require your code to be deterministic. It works, but it constrains how you write agents and can't capture everything a running process actually holds in memory.\nThere's a second approach that almost nobody in the AI engineering world is using yet: OS-level snapshot/restore. Freeze the entire process. Free all resources. Restore it exactly where it left off, with no replay log, no determinism requirements, and no step boundaries in your code.\nIn this talk I'll compare both approaches honestly, where each one wins and where each one breaks, then demo a live agent on Trigger.dev that checkpoints mid-execution, suspends at zero cost while waiting on a human, and resumes from snapshot. You'll leave with a clear framework for choosing the right durability model for your agents.",
             "day": "April 9",
             "time": "10:50-11:08am",
             "room": "Wesley",
@@ -1381,7 +1644,8 @@
             "speakers": []
         },
         {
-            "title": "Expo Session – ElevenLabs #1",
+            "title": "Reverse engineering a Viking VOIP phone protocol with Claude Code",
+            "description": "If you’ve ever tried to integrate with legacy hardware, you’ll know the frustration of opaque protocols, missing documentation, and devices that were never meant to be extended.\n\nBut what if you could systematically reverse engineer and control these systems anyway? Enter AI-assisted protocol analysis with Claude Code.\n\nIn this talk, we’ll walk through how to dissect and reconstruct the protocol behind a Viking VoIP phone—capturing traffic, identifying patterns, and using Claude Code to accelerate understanding and implementation. You’ll learn practical techniques for reverse engineering networked devices, how to leverage LLMs to speed up low-level analysis, and how to turn a black-box device into a programmable interface.",
             "day": "April 9",
             "time": "1:05-1:23pm",
             "room": "Shelley",
@@ -1399,7 +1663,7 @@
             "speakers": []
         },
         {
-            "title": "Expo Session – Braintrust #1",
+            "title": "The maturity phases of running evals",
             "description": "Most teams start with ad hoc spot-checks and end up needing a repeatable system that prevents regressions. This session walks through the maturity curve from manual examples, to automated test sets, to continuous evaluation tied to releases and real user traffic. You will leave with a clear model for what to do next at each stage, and what to avoid as you scale.",
             "day": "April 9",
             "time": "1:05-1:23pm",
@@ -1438,7 +1702,8 @@
             "speakers": []
         },
         {
-            "title": "Expo Session – Safe Intelligence #2",
+            "title": "BDD, ADR, PRD, WTF: Capturing Decisions for Humans and AI Alike",
+            "description": "Codex and Claude Code are magically productive if they do the right thing, don’t overstep boundaries and keep architecture consistent. But through the narrow window of a prompt it’s almost impossible to keep even small projects consistent as the code base grows. Human code review becomes impossible when PRs get to 10,000 lines with regularity.\n\nSpec-driven Development is a great step in the right direction, but it’s logical to go way further.\n\nIn this talk we cover our evolving approaches to development that use machine readable specs, Architectural Decision Records (ADRs), and closed testing loops to get increasingly tight control of agentic coding. The talk will include plenty of real examples from the techniques we use to ship production products at Safe Intelligence.",
             "day": "April 9",
             "time": "1:45-2:03pm",
             "room": "Shelley",
@@ -1448,6 +1713,7 @@
         },
         {
             "title": "Expo Session – Together AI #2",
+            "description": "Name: Zain HasanJob title: Developer Relations EngineerCompany: Together AIExpo session title: \nThe anatomy of an agent: Implementing and evaluating function calling and prompt caching at Together AI\nAbstract/tralking points: \nWe’ll begin by framing agents as state machines acting in an environment, where the model selects actions, tools execute them, and outputs define the next state. From there, we’ll dive into the various forms of function calling, how they work, and how we evaluate open-source models on the Together AI platform for function calling.\n\nThe second half focuses on prompt caching as the systems optimization that makes long tool-use chains practical. We’ll explain how prompt caching works, how Together AI evaluates and implements it, and how we optimize for cache hits across multi-data-center deployments. \n\nAdd photo",
             "day": "April 9",
             "time": "1:45-2:03pm",
             "room": "Wesley",
@@ -1483,7 +1749,8 @@
             "speakers": []
         },
         {
-            "title": "Expo Session – Microsoft #1",
+            "title": "Building Interactive UIs in VS Code with MCP Apps",
+            "description": "MCP Apps combine MCP tools with HTML resources to display rich, interactive content. When a host calls an MCP tool, the server returns both data and a UI that renders the result. VS Code supports rendering MCP App elements directly in your IDE. In this talk we’ll walk through what parts of the MCP spec need to be implemented for an MCP App to work and how to build an MCP App and use it in VS Code. We will also discuss security considerations when working with MCP and how we recommend mitigating them.",
             "day": "April 9",
             "time": "2:05-2:23pm",
             "room": "Wordsworth",
@@ -1492,7 +1759,7 @@
             "speakers": []
         },
         {
-            "title": "Expo Session – Braintrust #3",
+            "title": "How agent o11y differs from traditional o11y",
             "description": "Traditional observability tells you if a system is up and where it failed, but not whether it's actually delivering value to users. The best agent observability tools create a \"flywheel\" that connects observability and evals into a continuous improvement loop. This talk will show how agent observability drives not just uptime, but real agent quality, and how both technical and non-technical teams can power the flywheel together.",
             "day": "April 9",
             "time": "3:45-4:03pm",
@@ -1504,7 +1771,8 @@
             ]
         },
         {
-            "title": "Expo Session – Microsoft #2",
+            "title": "From Writing Code to Designing Systems: How the Developer Role Has Changed",
+            "description": "For decades, developers have been valued primarily for how much code they could write and how quickly they could write it. That model no longer scales. As AI becomes a first-class collaborator, the bottleneck is no longer syntax or implementation speed—it’s clarity of intent, architectural thinking, and the ability to coordinate work across many autonomous contributors.\n\nToday’s challenge is not \"How do I write this code?\" but \"How do I ensure this system is built correctly, consistently, and to company standards—across dozens of moving parts?\" Without structure, AI-assisted development risks fragmentation: inconsistent patterns, duplicated logic, and solutions that technically work but fail architectural, security, or organizational expectations.\n\nThis talk introduces a new mental model for modern development: the developer as planner, system designer, and orchestrator of agents. Using GitHub Copilot, GitHub Copilot CLI, and custom Copilot agents driven by agents.md, we’ll explore how developers can decompose large problems, delegate implementation to specialized AI agents, and encode standards, constraints, and intent directly into the workflow. Instead of prompting ad-hoc, we define explicit instructions per layer—frontend, backend, infrastructure, testing—so every agent builds the right thing in the right way.\n\nThe result is not less control, but more leverage: faster delivery, higher consistency, and systems that reflect deliberate design rather than accidental outcomes.\n\nWhat you’ll learn:\nHow the developer role is shifting from code producer to system designer, planner, and agent orchestrator\nHow to structure projects for agent-driven development, using GitHub Copilot CLI, Copilot Chat, and agents.md to encode standards and intent\nHow to ensure architectural consistency and quality at scale by giving agents clear responsibilities, constraints, and ownership boundaries",
             "day": "April 9",
             "time": "3:45-4:03pm",
             "room": "Wesley",
@@ -1543,7 +1811,8 @@
             "speakers": []
         },
         {
-            "title": "Expo Session – Stripe #1",
+            "title": "Building safe payment infrastructure for the autonomous economy",
+            "description": "Agents are evolving from calling free APIs to executing real transactions, creating a new challenge: how do we let software spend money autonomously without catastrophic risk? This talk presents Stripe's approach to solving the dual problems of secure credential transmission and making businesses discoverable to agents. Through live code examples, we'll explore how to build guardrails that make autonomous spend safe and examine what infrastructure is needed as agents purchasing becomes a core capability. Whether you're building agent frameworks or enabling your business to work with agents, you'll learn how to make agent transactions both powerful and safe.",
             "day": "April 9",
             "time": "4:05-4:23pm",
             "room": "Wordsworth",
@@ -1570,7 +1839,8 @@
             "speakers": []
         },
         {
-            "title": "Expo Session – Turbopuffer #2",
+            "title": "Benchmarking semantic code retrieval on Claude Code",
+            "description": "Claude Code, unlike Cursor, does not use semantic search for code retrieval. There are good reasons for this, but Cursor has consistently demonstrated that semantic retrieval can materially improve code search to improve answer accuracy, increase code retention, and reduce token usage. In this session, we’ll introduce a Claude Code plugin for semantic codebase search alongside other modalities (BM25, regex/globbing/grep, filtering), and demonstrate how an agent can choose the right tool for the job. We’ll share benchmark-style results that compare answer quality and token consumption with and without semantic retrieval across a small set of representative tasks.",
             "day": "April 10",
             "time": "10:30-10:48am",
             "room": "Wordsworth",
@@ -1579,7 +1849,8 @@
             "speakers": []
         },
         {
-            "title": "Expo Session – Safe Intelligence #1",
+            "title": "Spec-Driven Testing for Agents With A Brain the Size of A Planet",
+            "description": "Your agent is ready to deploy: running on the latest frontier model with a layer cake of fine-tunes and carefully engineered system prompts. But is it committed to the cause? Will it play its role without getting hijacked, distracted or just confused by minor input variations? Can we even specify what “good” looks like outside of a few prompt examples?\n\nUnfortunately testing agents can be harder than actually building them.\n\nIn this talk, we’ll cover practical ways to define agent behavior as a set of specs and automate testing beyond running the same canned prompts every time. You’ll learn how to write and apply different types of specs (red/gold team sets, rules, constraints, policies), and on the testing side we’ll cover robustness checks based on lightweight formal methods, and fuzzing with plenty of examples along the way.",
             "day": "April 10",
             "time": "10:50-11:08am",
             "room": "Shelley",
@@ -1588,7 +1859,8 @@
             "speakers": []
         },
         {
-            "title": "Expo Session – Trigger Dev #2",
+            "title": "Snapshot the Machine, Not the State: Firecracker MicroVMs for Durable AI Agents",
+            "description": "The standard way to make AI agents reliable is to decompose your logic into deterministic workflows, annotate step boundaries, and reason about replay semantics. That works fine for a lot of things. But it gets painful when your agent needs to install system packages, write temp files, stream tokens to a UI, and then wait three days for a human to click approve. At Trigger.dev, after two years of building open-source agent infrastructure, we took a different approach: just snapshot the whole machine. We run agents inside Firecracker microVMs. When an agent hits a wait, we snapshot the entire VM (process, memory, filesystem, installed packages) and release all compute. When the wait resolves, the VM restores in milliseconds. No replay, no rehydration, no step boundaries. Your code doesn't know it was ever suspended.\nThis talk is a technical walkthrough of how VM-level checkpointing works for AI agents. I'll cover the architecture, share real production numbers on snapshot sizes, restore latency, and cost, and talk honestly about the hard parts: network socket state, clock skew, and snapshot growth. I'll also demo it live. An interactive agent that streams output, accepts human input mid-execution, suspends via VM snapshot with compute dropping to zero, and resumes exactly where it left off. Everything is open-source and self-hostable.\nYou'll leave knowing when application-level checkpointing is the right call versus VM-level snapshots, and with enough detail to evaluate the approach for your own workloads.",
             "day": "April 10",
             "time": "10:50-11:08am",
             "room": "Wesley",
@@ -1597,7 +1869,8 @@
             "speakers": []
         },
         {
-            "title": "Expo Session – ElevenLabs #2",
+            "title": "How to talk to statues",
+            "description": "Museums and public spaces are full of stories—but they’re locked behind plaques, audio guides, and one-way experiences that rarely adapt to the person in front of them.\n\nBut what if you could just… talk to them? Enter multimodal AI agents powered by ElevenLabs.\n\nIn this talk, we’ll walk through how to build an app that lets users point their phone at a statue, identify it with computer vision, and bring it to life with a real-time voice conversation. We’ll cover the full stack—from visual recognition to conversational agents to expressive voice synthesis—and show how tools like ElevenAgents enable low-latency, human-like interactions across modalities. By the end, you’ll understand how to design and ship immersive, multimodal experiences that turn static objects into interactive characters.",
             "day": "April 10",
             "time": "10:50-11:08am",
             "room": "Wordsworth",
@@ -1607,6 +1880,7 @@
         },
         {
             "title": "Expo Session – Together AI #1",
+            "description": "Name: Rishabh Bhargava Job title: Director, EngineeringCompany: Together AI Expo session title: Engineering voice agents: Latency, quality, and scaleAbstract/tralking points: \nBut great voice agents require great engineering execution. This session walks through the full STT → LLM → TTS pipeline with a focus on what actually matters in production: \nLatency: Users notice above 500ms, hang up above 1s; we’ll cover real-time APIs, and model colocation.\nIntelligence: Context handling, tool calling, and complex multi-step workflows \nNaturalness: Why voice quality directly impacts user trust, especially when serving users across languages and in use cases where emotion matters\nReliability: Observability, graceful degradation, and maintaining 99.9% uptime at scale\n\nAdd photo",
             "day": "April 10",
             "time": "1:05-1:23pm",
             "room": "Shelley",
@@ -1633,7 +1907,8 @@
             "speakers": []
         },
         {
-            "title": "Expo Session – Snorkel #1",
+            "title": "Task Fidelity Scaling Laws",
+            "description": "Most teams trying to improve LLM agents reach for bigger models, better RL, or more data. This talk is on a lever that often dominates all three: task fidelity. In controlled TerminalBench experiments, fine-tuning on a small set of well-posed, non-trivial tasks dramatically outperforms training on an equal number of low-fidelity tasks with the same model and compute. The gap isn't cosmetic. Ambiguous or misaligned specs systematically push agents into confident but fundamentally wrong strategies. The model doesn't just fail more — it internalizes the wrong behavior.\nSo what makes a task actually train an agent? From large-scale trace analysis, we distill practical criteria you can apply immediately: how to write objectives that are precise without being trivial, how to align tests with intended strategy, and how to detect when a task is generating noise instead of signal. Small spec changes materially alter what the model learns. The takeaway: for agent fine-tuning, task fidelity behaves like a scaling law. Before increasing model size or RL budget, fix your tasks.",
             "day": "April 10",
             "time": "1:25-1:43pm",
             "room": "Shelley",
@@ -1642,7 +1917,8 @@
             "speakers": []
         },
         {
-            "title": "Expo Session – Unblocked #2",
+            "title": "Stop babysitting your agents: building a context engine for mergeable code",
+            "description": "AI coding agents are fast, capable, and context-blind. They generate code that compiles but miss your team's conventions, ignores past decisions, and breaks patterns— because they don't understand how your system actually works. The fix most teams try (more MCP servers, more rules files, team skills, bigger context windows) gives agents access to information without giving them understanding.\nThis talk shows what changes when you close that gap with a context engine. I'll reference a real coding task run without and with organizational context: the first took 2.5 hours and 20.9M tokens with multiple rounds of human correction, the other took 25 minutes and 10.8M tokens and produced mergeable code on the first pass. Same agent, same model. Includes a short demo showing the moment organizational context changes the agent's approach.\nYou'll see the three problems a context engine solves — quality, efficiency, and autonomy — and the hard lessons we learned getting it wrong before we got it right.",
             "day": "April 10",
             "time": "1:25-1:43pm",
             "room": "Wesley",
@@ -1674,7 +1950,8 @@
             ]
         },
         {
-            "title": "Expo Session – Stripe #2",
+            "title": "Mastering AI Pricing: Flexible & Agile Monetization for your AI solutions",
+            "description": "Monetizing AI is hard. Rising GPU and inference costs are squeezing margins, and traditional SaaS pricing simply does not work for the unpredictable compute demands of new-age AI companies. With models constantly shifting across credits, tokens, and seats, a new challenge emerges: how do we charge for AI without stalling growth? This talk presents a framework for solving the dual problems of aligning charge metrics with true customer value and balancing predictable revenue with rapid adoption. Through real-world examples, we'll explore how to build guardrails that protect your margins and see how Stripe’s world-class usage-based billing solution helps AI companies launch quickly and monetize with ultimate agility. Whether you're launching your first AI product or revamping your current model, you'll learn how to make your pricing strategy both profitable and adaptable.",
             "day": "April 10",
             "time": "1:45-2:03pm",
             "room": "Wesley",
@@ -1719,7 +1996,7 @@
             "speakers": []
         },
         {
-            "title": "Expo Session – Braintrust #2",
+            "title": "Does GenAI \"belong\" to data scientists?",
             "description": "GenAI work sits at the intersection of modelling, product, and software engineering, and many orgs are still arguing about ownership. This session explores what data scientists uniquely contribute, what has shifted toward application engineering, and how teams can split responsibilities without creating bottlenecks. The goal is a practical operating model that ships features faster while improving quality and safety.",
             "day": "April 10",
             "time": "3:45-4:03pm",
@@ -1731,7 +2008,8 @@
             ]
         },
         {
-            "title": "Expo Session – Snorkel #2",
+            "title": "Stop Making Models Bigger. Make Them Behave",
+            "description": "Everyone knows bigger models reason better. What’s less obvious is that they often behave worse, especially when tools are involved.\nIn this talk showing a practical application of research around task fidelity, we’ll show how a 4B model was fine-tuned to beat a 235B model on real financial analysis tasks – not by adding more reasoning, but by enforcing tool discipline. Using reinforcement learning with the open-source rLLM framework, the model learned to explore schemas, validate outputs, and retry failures instead of hallucinating confident nonsense.\nThe key surprise: training on simple tool interactions transferred cleanly to much harder, multi-step problems. If you’re building LLM systems that touch things like databases, APIs, or internal tools, this talk focuses on the behaviors that actually matter — and how to teach them without frontier-scale compute.",
             "day": "April 10",
             "time": "3:45-4:03pm",
             "room": "Wordsworth",
@@ -1749,12 +2027,13 @@
             "speakers": []
         },
         {
-            "title": "Expo Session – Turbopuffer #1",
-            "day": "April 10",
+            "title": "RAG is dead, right??",
+            "description": "\"RAG is dead\" has been an enduring hot take in AI engineering. But in practice, what’s actually dying is the idea that retrieval equals \"just embed and run vector search and call it a day\". What’s thriving is a broader, more capable set of search behaviors inside agents. In this session, we’ll define RAG and agentic search in the specific context of code retrieval, then use real-world patterns from modern coding assistants to show why both approaches keep showing up in successful systems. You’ll walk away with a clearer mental model for when embeddings help, when to use structured/lexical search, and why hybrid, tool-rich retrieval is quickly becoming the default for serious codebase navigation.",
+            "day": "April 9",
             "time": "3:45-4:03pm",
-            "room": "Wesley",
+            "room": "Abbey",
             "type": "expo_session",
-            "track": "Expo Sessions (Wesley)",
+            "track": "Expo Sessions (Abbey)",
             "speakers": []
         },
         {
@@ -1769,7 +2048,8 @@
             ]
         },
         {
-            "title": "Expo Session – Sonar #1",
+            "title": "Can LLMs generate Enterprise Quality Code?",
+            "description": "We all know how fast it is to create an app with modern AI agents but how do we ensure the code is reliable, maintainable and secure enough to be used by enterprises? In this talk we’ll share a benchmark from our testing of 50+ (and growing) of the latest and highest performing large language models and show how they compare not just on task completion but on the quality of the code they create. You’ll see that models are not the same and that some produce more than 2x the issues of others. Once you understand your model how do you protect yourself from its weaknesses? We’ll show how you can integrate AI Agents with deterministic static analysis to ensure enterprise level quality without killing the AI Productivity gains.",
             "day": "April 10",
             "time": "4:05-4:23pm",
             "room": "Wordsworth",
