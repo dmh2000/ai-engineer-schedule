@@ -69,8 +69,8 @@ function wizardReducer(state: WizardState, action: WizardAction): WizardState {
 export function useWizard(groups: TimeSlotGroup[]) {
   const [state, dispatch] = useReducer(wizardReducer, {
     currentStep: 0,
-    selections: new Map(),
-    skipped: new Set(),
+    selections: new Map<number, Session>(),
+    skipped: new Set<number>(),
     currentSelection: null,
   });
 
