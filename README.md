@@ -47,6 +47,8 @@ npx vitest run src/data/groupSessions.test.ts   # Run a single test file
 
 ## Session Data
 
+The session data from the ai-engineer site may be updated. You may need to download the 
+current data from https://www.ai.engineer/europe/sessions.json and run it throught the sorter. 
 Raw session data lives in `sessions/`. To re-sort after edits:
 
 ```bash

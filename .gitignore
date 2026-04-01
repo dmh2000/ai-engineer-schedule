@@ -2,3 +2,4 @@
 .superpowers/
 .venv/
 node_modules/
+.claude
