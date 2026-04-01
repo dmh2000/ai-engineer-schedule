@@ -1,14 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Landing from "./pages/Landing";
 import Wizard from "./pages/Wizard";
-
-function Placeholder({ name }: { name: string }) {
-  return (
-    <div className="flex items-center justify-center min-h-screen">
-      <h1 className="text-2xl font-bold">{name}</h1>
-    </div>
-  );
-}
+import Summary from "./pages/Summary";
 
 export default function App() {
   return (
@@ -16,7 +9,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Landing />} />
         <Route path="/build" element={<Wizard />} />
-        <Route path="/summary" element={<Placeholder name="Summary" />} />
+        <Route path="/summary" element={<Summary />} />
       </Routes>
     </BrowserRouter>
   );
