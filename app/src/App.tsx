@@ -1,5 +1,6 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Landing from "./pages/Landing";
+import Wizard from "./pages/Wizard";
 
 function Placeholder({ name }: { name: string }) {
   return (
@@ -14,7 +15,7 @@ export default function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Landing />} />
-        <Route path="/build" element={<Placeholder name="Wizard" />} />
+        <Route path="/build" element={<Wizard />} />
         <Route path="/summary" element={<Placeholder name="Summary" />} />
       </Routes>
     </BrowserRouter>
